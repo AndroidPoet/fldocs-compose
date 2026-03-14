@@ -111,7 +111,7 @@ func main() {
 				return err
 			}
 			if doc == nil {
-				fmt.Fprintf(os.Stderr, "No doc found for '%s'. Try: fldocs search %s\n", args[0], args[0])
+				fmt.Fprintf(os.Stderr, "No doc found for '%s'. Try: composedocs search %s\n", args[0], args[0])
 				os.Exit(1)
 			}
 
